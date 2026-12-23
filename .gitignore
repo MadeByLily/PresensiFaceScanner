@@ -1,0 +1,18 @@
+# Hasil compile otomatis Java (tidak perlu di-upload)
+bin/
+
+# Library .jar (ukurannya besar, bagikan lewat Google Drive saja)
+lib/
+
+# Data pribadi & foto wajah (biar privasi aman!)
+dataset/
+mahasiswa.csv
+presensi.csv
+
+# Model wajah hasil latihan lokal (otomatis dibuat ulang saat daftar wajah)
+model/face_model.yml
+model/labels.csv
+model/sface_embeddings.csv
+# File sampah sistem operasi
+.DS_Store
+Thumbs.db
